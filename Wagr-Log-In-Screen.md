@@ -1,4 +1,8 @@
-## Page 1: WAGR Login Screen
+## Page 1: Wagr Login Screen
+
+Purpose: To log-in to the Wagr application using a Facebook authentication process.
+
+Assumptions: 1) Facebook authentication will be used for all users.  2) You MUST have a Facebook account to create a user record.  3) Once you log in through your Facebook account initially, you will be automatically logged into the app in the future.
 
 1) From opening screen, directed to "Log In Through Facebook" button.  
 2) When selected, a Facebook log-in screen will pop up.  User will be asked to log in through Facebook credentials.  
@@ -30,6 +34,4 @@
 
 1) Open up Wagr app.  
 2) Select "Log-In Through Facebook" button from bottom of the screen.  
-3) In the Facebook log-in screen, enter correct log-in credentials.  
-4) Verify that user is directed to the Wagr home screen.  
-5) Verify on the back end that no user record was created and that user was directed to correct existing user record via Facebook ID.  
+3) Verify that user is logged in automatically to his existing user record.
