@@ -23,5 +23,13 @@ Purpose: To create a new bet record.  Each bet record will be logged into the sy
 
 # Part 2: Screen 1 - Bet Name and Description
 
-1) Two text fields will be on this screen: Bet Name and Bet Description.  There will
-2) Bet Name: limited to 50 characters
+1) Two text fields will be on this screen with the following captions: Bet Name and Bet Description.  There will also be a "next" button.  
+2) Bet Name: limited to 50 characters.  
+3) Bet description: Limited to 250 characters.  
+4) When either the Next Button is selected or the screen is swiped right or left, the following updated will be made to the Bet Object:  
+   4a) The Bet Name field will populate with value of the Bet Name field on Screen 1.
+   4b) The Bet Description field will populate with value of the Bet Description field on Screen 1.
+
+# Part 2: Screen 2 - Bet Win Condition
+1) A header at the top of the screen states "Select Win Condition."  A pick list gives the user four options:
+  1a) 
