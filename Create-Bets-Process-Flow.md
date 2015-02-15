@@ -14,6 +14,8 @@ Purpose: To create a new bet record.  Each bet record will be logged into the sy
 6) Participant Counter: Counts number of participants in bet
 7) Bet Administrator(s):  An Array which tracks which users have administrative privileges. 
 
+Assumptions:  When the "Closest Number:" option is selected, the system will always assume the winner to be the person with the closest guess who has not gone over.  Currently, no option exists which allows users to go over.  
+
 # Part 1: Navigating to Create Bet screen.
 
 1) Select menu icon in top-left portion of screen  
@@ -26,10 +28,16 @@ Purpose: To create a new bet record.  Each bet record will be logged into the sy
 1) Two text fields will be on this screen with the following captions: Bet Name and Bet Description.  There will also be a "next" button.  
 2) Bet Name: limited to 50 characters.  
 3) Bet description: Limited to 250 characters.  
-4) When either the Next Button is selected or the screen is swiped right or left, the following updated will be made to the Bet Object:  
+4) When either the Next Button is selected or the screen is swiped left, the following updated will be made to the Bet Object:  
    4a) The Bet Name field will populate with value of the Bet Name field on Screen 1.
    4b) The Bet Description field will populate with value of the Bet Description field on Screen 1.
+5) User will be moved to screen 2.
 
 # Part 2: Screen 2 - Bet Win Condition
 1) A header at the top of the screen states "Select Win Condition."  A pick list gives the user four options:
-  1a) 
+  1a) Highest Number
+  1b) Lowest Number
+  1c) Closest Number
+  1d) Pick the winner
+2) A "Next" button will be at the bottom of the screen.
+2) When either the 
