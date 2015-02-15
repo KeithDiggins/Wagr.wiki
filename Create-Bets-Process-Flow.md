@@ -2,17 +2,26 @@
 
 Purpose: To create a new bet record.  Each bet record will be logged into the system with the following fields:
 
-1) Bet ID: Primary key.  Integer, automatically generated.
-2) Bet Name: Alpha-numeric test field.  50 character limit.
-3) Bet Description: Alpha-numeric text field.  50 character limit.
-4) Bet Win Condition: Option string.  Four options will be made available:
+1) Bet ID: Primary key.  Integer, automatically generated.  
+2) Bet Name: Alpha-numeric test field.  50 character limit.  
+3) Bet Description: Alpha-numeric text field.  250 character limit.  
+4) Bet Win Condition: Option string.  Four options will be made available:  
    4a. Highest Number: Each user will be be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the highest number as of the bet resolution time and date.  An example of when to use this win condition would be a bet on who can drink the most beers over a period of time.  
-   4b. Lowest Number:  Each user will be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the lowest number as of the best resolution time and date.  An example of when to use this win condition would be a bet on who can achieve the lowest score in a game of golf.
-   4c. Closest Number:  Each user will be able to bet a number.  
-   4d. Pick The Winner: Winner will have selected
-5) Bet Group: An array which tracks all of the User IDs associated with the bet.
-6) Bet Pa
-7) Bet Administrator(s)
+   4b. Lowest Number:  Each user will be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the lowest number as of the best resolution time and date.  An example of when to use this win condition would be a bet on who can achieve the lowest score in a game of golf.  
+   4c. Closest Number:  Each user will be able to bet a number.  During the Set-Bet Period, he will be able to change the number.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  The winner will be whoever is closest to a winning number, without going over.  An example would be a bet on how many Jelly Beans are in a jar.  
+   4d. Pick The Winner: Each user will select an option from a pick-list.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  
+5) Bet Group: An array which tracks all of the User IDs associated with the bet.  
+6) Participant Counter: Counts number of participants in bet
+7) Bet Administrator(s):  An Array which tracks which users have administrative privileges. 
 
-1) Select menu icon in top-left portion of screen
-2) Select
+# Part 1: Navigating to Create Bet screen.
+
+1) Select menu icon in top-left portion of screen  
+2) Select "+Create Bet" Option.
+3) You will be directed to the Create Bet Screen.  
+4) A new bet object will be generated.  Bet ID will be auto-generated.
+
+# Part 2: Screen 1 - Bet Name and Description
+
+1) Two text fields will be on this screen: Bet Name and Bet Description.  There will
+2) Bet Name: limited to 50 characters
