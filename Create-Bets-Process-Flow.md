@@ -22,14 +22,14 @@ Assumptions:  When the "Closest Number:" option is selected, the system will alw
 1) Select menu icon in top-left portion of screen  
 2) Select "+Create Bet" Option.
 3) You will be directed to the Create Bet Screen.  
-4) A new bet object will be generated.  Bet ID will be auto-generated.
+4) A bet object will be created on the client side with all of the same fields specified above except for Bet ID.
 
 # Part 2: Screen 1 - Bet Name and Description
 
 1) Two text fields will be on this screen with the following captions: Bet Name and Bet Description.  There will also be a "next" button.  
 2) Bet Name: limited to 50 characters.  
 3) Bet description: Limited to 250 characters.  
-4) When either the Next Button is selected or the screen is swiped left, the following updated will be made to the Bet Object:  
+4) When either the Next Button is selected or the screen is swiped left, the following updatsd will be made to the Bet Object:  
    4a) The Bet Name field will populate with value of the Bet Name field on Screen 1.
    4b) The Bet Description field will populate with value of the Bet Description field on Screen 1.
 5) User will be moved to screen 2.
@@ -42,4 +42,4 @@ Assumptions:  When the "Closest Number:" option is selected, the system will alw
   1d) Pick the winner
 2) A "Next" button will be at the bottom of the screen.
 3) When the user either swipes to the left or right or clicks the "Next" button, the Bet Win Condition field will populate with the selection.
-4) If
+4) 
