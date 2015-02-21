@@ -21,7 +21,7 @@ Purpose: To create a new bet record on the client side, which will be ultimately
 
 
 Assumptions:  
-1) When the "Closest Number:" option is selected, the system will always assume the winner to be the person with the closest guess who has not gone over.  Currently, no option exists which allows users to go over. 
+1) When the "Closest Number:" option is selected, the system will always assume the winner to be the person with the closest guess who has not gone over.  Currently, no option exists which allows users to go over.  
 2) The user will not be allowed to move forward on the screen by swiping or pressing next until he has completed the required actions on the screen.
 
 # Part 1: Navigating to Create Bet screen.
