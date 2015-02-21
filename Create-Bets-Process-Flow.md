@@ -9,11 +9,14 @@ Purpose: To create a new bet record.  Each bet record will be logged into the sy
    4a. Highest Number: Each user will be be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the highest number as of the bet resolution time and date.  An example of when to use this win condition would be a bet on who can drink the most beers over a period of time.  
    4b. Lowest Number:  Each user will be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the lowest number as of the best resolution time and date.  An example of when to use this win condition would be a bet on who can achieve the lowest score in a game of golf.  
    4c. Closest Number:  Each user will be able to bet a number.  During the Set-Bet Period, he will be able to change the number.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  The winner will be whoever is closest to a winning number, without going over.  An example would be a bet on how many Jelly Beans are in a jar.  
-   4d. Pick The Winner: Each user will select an option from a pick-list.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  
-5) Bet Group: An array which tracks all of the User records associated with the bet.  
-6) Participant Counter: Counts number of participants in bet
-7) Winning Value: The winning value determined by the administrator.  Currently will be text amount.
-8) Winning User(s): Array determining winning user IDs.
+   4d. Pick The Winner: Each user will select an option from a pick-list.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement. 
+5) Bet Exclusiveness: A boolean field which tracks whether two users can set the same bet 
+6) Bet Group: An array which tracks all of the User records associated with the bet. 
+7) Participant Counter: Counts number of participants in bet
+8) Winning Value: The winning value determined by the administrator.  Currently will be text amount.
+9) Winning User(s): Array determining winning user IDs.
+10) Monetary Prize:  A boolean field denoting whether there is a monetary prize
+11) Prize Amount: If prize is monetary, a currency field.  Otherwise text.
 
 Assumptions:  When the "Closest Number:" option is selected, the system will always assume the winner to be the person with the closest guess who has not gone over.  Currently, no option exists which allows users to go over.  
 
@@ -40,6 +43,9 @@ Assumptions:  When the "Closest Number:" option is selected, the system will alw
   1b) Lowest Number
   1c) Closest Number
   1d) Pick the winner
-2) A "Next" button will be at the bottom of the screen.
-3) When the user either swipes to the left or right or clicks the "Next" button, the Bet Win Condition field will populate with the selection.
-4) 
+2) A checkmark field with caption "No Two Bets Can Be the Same" will be available.
+3) A "Next" button will be at the bottom of the screen.
+4) When the user either swipes to the left or right or clicks the "Next" button, the Bet Win Condition field will populate with the selection.  The "Bet Exclusiveness" field will be entered as "True" if the field is checked, false if unchecked.
+5) If Win Condition is 1a, 1b or 1c, move on to Part 3.  If it is 1d, move on to part 2a.
+
+# Part 2a: Screen 2a: Pick the Winner Options
