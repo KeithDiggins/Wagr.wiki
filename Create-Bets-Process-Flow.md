@@ -11,13 +11,13 @@ Purpose: To create a new bet record on the client side, which will be ultimately
    4c. Closest Number:  Each user will be able to bet a number.  During the Set-Bet Period, he will be able to change the number.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  The winner will be whoever is closest to a winning number, without going over.  An example would be a bet on how many Jelly Beans are in a jar.  
    4d. Pick The Winner: Each user will select an option from a pick-list.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement. 
 5) Winning options: An array which tracks all possible Winning Options if "Pick the Winner" is selected.
-6) Bet Exclusiveness: A boolean field which tracks whether two users can set the same bet 
+6) Bet Exclusiveness: A boolean field which tracks whether two users can set the same bet   
 7) Bet Group: An array which tracks all of the User records associated with the bet. 
-8) Participant Counter: Counts number of participants in bet
-9) Winning Value: The winning value determined by the administrator.  Currently will be text amount.
-10) Winning User(s): Array determining winning user IDs.
-11) Monetary Prize:  A boolean field denoting whether there is a monetary prize
-12) Prize Amount: If prize is monetary, a currency field.  Otherwise text.
+8) Participant Counter: Counts number of participants in bet  
+9) Winning Value: The winning value determined by the administrator.  Currently will be text amount.  
+10) Winning User(s): Array determining winning user IDs.  
+11) Monetary Prize:  A boolean field denoting whether there is a monetary prize  
+12) Prize Amount: If prize is monetary, a currency field.  Otherwise text.  
 
 
 Assumptions:  
