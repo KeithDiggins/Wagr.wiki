@@ -43,25 +43,25 @@ Required actions: Population of Bet Name and Bet Description fields.
    4b) The Bet Description field will populate with value of the Bet Description field on Screen 1.
 5) User will be moved to screen 2.
 
-# Part 2: Screen 2 - Bet Win Condition
+# Part 2: Screen 2 - Bet Win Condition  
 
-Required Actions: Selection of a Win Condition from the Pick List.
+Required Actions: Selection of a Win Condition from the Pick List.  
 
-1) A header at the top of the screen states "Select Win Condition."  A pick list gives the user four options:
-  1a) Highest Number
-  1b) Lowest Number
-  1c) Closest Number
-  1d) Pick the winner
-2) A checkmark field with caption "No Two Bets Can Be the Same" will be available.
-3) A "Next" button will be at the bottom of the screen.
-4) When the user either swipes to the left or right or clicks the "Next" button, the Bet Win Condition field will populate with the selection.  The "Bet Exclusiveness" field will be entered as "True" if the field is checked, false if unchecked.
-5) If Win Condition is 1a, 1b or 1c, move on to Part 3.  If it is 1d, move on to Part 2a.
+1) A header at the top of the screen states "Select Win Condition."  A pick list gives the user four options:  
+  1a) Highest Number  
+  1b) Lowest Number  
+  1c) Closest Number  
+  1d) Pick the winner  
+2) A checkmark field with caption "No Two Bets Can Be the Same" will be available.  
+3) A "Next" button will be at the bottom of the screen.  
+4) When the user either swipes to the left or right or clicks the "Next" button, the Bet Win Condition field will populate with the selection.  The "Bet Exclusiveness" field will be entered as "True" if the field is checked, false if unchecked.  
+5) If Win Condition is 1a, 1b or 1c, move on to Part 3.  If it is 1d, move on to Part 2a.  
 
-# Part 2a: Screen 2a: Pick the Winner Options
+# Part 2a: Screen 2a: Pick the Winner Options  
 
-Required Actions: Addition of at least two winning options.
+Required Actions: Addition of at least two winning options.  
 
 1) A header is at the top of the screen "Add At Least Two Winning Options".  
-2) An option counter on the top-left side of the screen will display the number of options available. It should initially display at zero.
-3) A text box will display on the screen with caption "Add Winning Option."
-4) 
+2) An option counter on the top-left side of the screen will display the number of options available. It should initially display at zero.  
+3) A text box will display on the screen with caption "Add Winning Option."  
+4)   
