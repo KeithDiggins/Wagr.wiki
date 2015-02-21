@@ -3,16 +3,17 @@
 Purpose: To create a new bet record.  Each bet record will be logged into the system with the following fields:
 
 1) Bet ID: Primary key.  Integer, automatically generated.  
-2) Bet Name: Alpha-numeric test field.  50 character limit.  
+2) Bet Name: Alpha-numeric text field.  50 character limit.  
 3) Bet Description: Alpha-numeric text field.  250 character limit.  
 4) Bet Win Condition: Option string.  Four options will be made available:  
    4a. Highest Number: Each user will be be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the highest number as of the bet resolution time and date.  An example of when to use this win condition would be a bet on who can drink the most beers over a period of time.  
    4b. Lowest Number:  Each user will be assigned a trackable number.  This number can be moved up or down by an administrator.  The winner of the bet will be whoever has the lowest number as of the best resolution time and date.  An example of when to use this win condition would be a bet on who can achieve the lowest score in a game of golf.  
    4c. Closest Number:  Each user will be able to bet a number.  During the Set-Bet Period, he will be able to change the number.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  The winner will be whoever is closest to a winning number, without going over.  An example would be a bet on how many Jelly Beans are in a jar.  
    4d. Pick The Winner: Each user will select an option from a pick-list.  The administrator will be able to set an optional control to keep any two users from betting the same number, but that will not be a requirement.  
-5) Bet Group: An array which tracks all of the User IDs associated with the bet.  
+5) Bet Group: An array which tracks all of the User records associated with the bet.  
 6) Participant Counter: Counts number of participants in bet
-7) Bet Administrator(s):  An Array which tracks which users have administrative privileges. 
+7) Winning Value: The winning value determined by the administrator.  Currently will be text amount.
+8) Winning User(s): Array determining winning user IDs.
 
 Assumptions:  When the "Closest Number:" option is selected, the system will always assume the winner to be the person with the closest guess who has not gone over.  Currently, no option exists which allows users to go over.  
 
@@ -40,4 +41,5 @@ Assumptions:  When the "Closest Number:" option is selected, the system will alw
   1c) Closest Number
   1d) Pick the winner
 2) A "Next" button will be at the bottom of the screen.
-2) When either the 
+3) When the user either swipes to the left or right or clicks the "Next" button, the Bet Win Condition field will populate with the selection.
+4) If
